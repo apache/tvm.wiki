@@ -1,8 +1,4 @@
-# Benchmark
-
-See readme page here https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers
-
-## ARM CPU
+# ARM CPU
 Note: If a board has big.LITTLE archtiecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used.
 
 - **Firefly-RK3399 : 2 x Cortex A73 1.8Ghz**
@@ -53,3 +49,6 @@ mobilenet            42.05 ms            (0.08 ms)
 resnet-18            67.28 ms            (0.05 ms)
 vgg-16               427.75 ms           (8.58 ms)
 ```
+
+# Reproduce
+see readme page here https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers

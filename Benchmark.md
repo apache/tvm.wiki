@@ -1,5 +1,5 @@
 # ARM CPU
-Note: If a board has big.LITTLE archtiecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used.
+Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used.
 
 - **Firefly-RK3399 : 2 x Cortex A73 1.8Ghz**
 ```bash

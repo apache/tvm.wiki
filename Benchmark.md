@@ -7,7 +7,7 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 Network Name         Mean Inference Time (std dev)
 --------------------------------------------------
 squeezenet v1.1      48.87 ms            (1.07 ms)
-mobilenet            82.16 ms            (0.09 ms)
+mobilenet            77.86 ms            (0.09 ms)
 resnet-18            162.55 ms           (0.14 ms)
 vgg-16               912.44 ms           (0.32 ms)
 ```
@@ -18,7 +18,7 @@ vgg-16               912.44 ms           (0.32 ms)
 Network Name         Mean Inference Time (std dev)
 --------------------------------------------------
 squeezenet v1.1      92.34 ms            (0.07 ms)
-mobilenet            145.22 ms           (0.11 ms)
+mobilenet            124.34 ms           (0.11 ms)
 resnet-18            325.06 ms           (0.23 ms)
 vgg-16               crashed due to out of memeory
 ```
@@ -30,7 +30,7 @@ vgg-16               crashed due to out of memeory
 Network Name         Mean Inference Time (std dev)
 -------------------------------------------------
 squeezenet v1.1      27.53 ms            (1.14 ms)
-mobilenet            46.53 ms            (0.31 ms)
+mobilenet            42.53 ms            (0.31 ms)
 resnet-18            76.74 ms            (0.18 ms)
 vgg-16               479.84 ms           (0.92 ms)
 ```

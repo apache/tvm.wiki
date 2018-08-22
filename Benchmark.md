@@ -1,4 +1,4 @@
-# ARM CPU
+## ARM CPU
 Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used. We use dtype=float32 and batch_size=1 for the following benchmark.
 
 - **Firefly-RK3399 : 2 x Cortex A73 1.8Ghz**
@@ -58,7 +58,7 @@ resnet-18            1243.49 ms          (0.67 ms)
 vgg-16               crashed due to out of memeory
 ```
 
-# NVIDIA GPU
+## NVIDIA GPU
 
 dtype=float32 and batch_size=1
 

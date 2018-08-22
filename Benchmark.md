@@ -41,7 +41,7 @@ vgg-16               479.84 ms           (0.92 ms)
 Network Name         Mean Inference Time (std dev)
 --------------------------------------------------
 squeezenet v1.1      23.57 ms            (0.42 ms)
-mobilenet            40.73 ms            (0.11 ms)
+mobilenet            38.86 ms            (0.11 ms)
 resnet-18            63.95 ms            (0.03 ms)
 vgg-16               407.75 ms           (9.57 ms)
 ```

@@ -59,8 +59,12 @@ vgg-16               crashed due to out of memeory
 ```
 
 # NVIDIA GPU
--  **1080 Ti**
+
 dtype=float32 and batch_size=1
+
+-  **NVIDIA 1080 Ti**
+
+```bash
 --------------------------------------------------
 Network Name         Mean Inference Time (std dev)
 --------------------------------------------------
@@ -68,6 +72,8 @@ resnet-50            2.95 ms             (0.01 ms)
 mobilenet            0.63 ms             (0.04 ms)
 vgg-19               4.83 ms             (0.04 ms)
 inception_v3         6.17 ms             (0.01 ms)
+```
+
 
 # Reproduce
 see readme page here https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers

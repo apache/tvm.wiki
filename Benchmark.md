@@ -88,7 +88,9 @@ inception_v3         9.65 ms             (0.04 ms)
 
 ## Mobile GPU
 
-- ** Mali T860 MP4 **
+dtype=float32 and batch_size=1
+
+-  **Mali T860 MP4**
 
 ```bash
 --------------------------------------------------

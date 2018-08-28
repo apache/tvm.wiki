@@ -68,12 +68,37 @@ dtype=float32 and batch_size=1
 --------------------------------------------------
 Network Name         Mean Inference Time (std dev)
 --------------------------------------------------
-resnet-50            2.95 ms             (0.01 ms)
-mobilenet            0.63 ms             (0.04 ms)
-vgg-19               4.83 ms             (0.04 ms)
-inception_v3         6.17 ms             (0.01 ms)
+resnet-50            2.69 ms             (0.04 ms)
+mobilenet            0.62 ms             (0.00 ms)
+vgg-19               4.56 ms             (0.01 ms)
+inception_v3         5.75 ms             (0.00 ms)
 ```
 
+-  **NVIDIA Titan X**
+
+```bash
+--------------------------------------------------
+Network Name         Mean Inference Time (std dev)
+--------------------------------------------------
+resnet-50            4.34 ms             (0.03 ms)
+mobilenet            0.98 ms             (0.00 ms)
+vgg-19               7.38 ms             (0.00 ms)
+inception_v3         9.65 ms             (0.04 ms)
+```
+
+## Mobile GPU
+
+- ** Mali T860 MP4 **
+
+```bash
+--------------------------------------------------
+Network Name         Mean Inference Time (std dev)
+--------------------------------------------------
+squeezenet_v1.1      58.78 ms            (1.05 ms)
+mobilenet            78.39 ms            (1.33 ms)
+resnet-18            125.77 ms           (3.07 ms)
+vgg-16               676.56 ms           (4.66 ms)
+```
 
 # Reproduce
 see readme page here https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers

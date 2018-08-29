@@ -1,3 +1,7 @@
+# Content
+
+[ARM CPU](#arm-cpu)
+
 ## ARM CPU
 Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used. We use dtype=float32 and batch_size=1 for the following benchmark.
 

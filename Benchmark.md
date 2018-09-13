@@ -9,7 +9,7 @@
 ## ARM CPU
 Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used. We use dtype=float32 and batch_size=1 for the following benchmark.
 
-- **Firefly-RK3399 : 2 x Cortex A73 1.8Ghz**
+- **Firefly-RK3399 : 2 x Cortex A72 1.8Ghz**
 ```bash
 --------------------------------------------------
 Network Name         Mean Inference Time (std dev)

@@ -4,7 +4,10 @@
 
 [NVIDIA GPU](#nvidia-gpu)
 
+[AMD GPU](#amd-gpu)
+
 [Mobile GPU](#mobile-gpu)
+
 
 ## ARM CPU
 Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used. We use dtype=float32 and batch_size=1 for the following benchmark.
@@ -108,6 +111,19 @@ squeezenet_v1.1      58.78 ms            (1.05 ms)
 mobilenet            78.39 ms            (1.33 ms)
 resnet-18            125.77 ms           (3.07 ms)
 vgg-16               676.56 ms           (4.66 ms)
+```
+
+## AMD GPU
+dtype=float32 and batch_size=1
+
+```bash
+--------------------------------------------------
+Network Name         Mean Inference Time (std dev)
+--------------------------------------------------
+resnet-50            4.44 ms             (0.01 ms)
+mobilenet            1.01 ms             (0.00 ms)
+vgg-19               7.03 ms             (0.00 ms)
+inception_v3         8.80 ms             (0.03 ms)
 ```
 
 # Reproduce

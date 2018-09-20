@@ -69,6 +69,22 @@ resnet-18            1243.49 ms          (0.67 ms)
 vgg-16               crashed due to out of memeory
 ```
 
+## Mobile GPU
+
+dtype=float32 and batch_size=1
+
+-  **Mali T860 MP4**
+
+```bash
+--------------------------------------------------
+Network Name         Mean Inference Time (std dev)
+--------------------------------------------------
+squeezenet_v1.1      58.78 ms            (1.05 ms)
+mobilenet            78.39 ms            (1.33 ms)
+resnet-18            125.77 ms           (3.07 ms)
+vgg-16               676.56 ms           (4.66 ms)
+```
+
 ## NVIDIA GPU
 
 dtype=float32 and batch_size=1
@@ -97,24 +113,10 @@ vgg-19               7.38 ms             (0.00 ms)
 inception_v3         9.65 ms             (0.04 ms)
 ```
 
-## Mobile GPU
-
-dtype=float32 and batch_size=1
-
--  **Mali T860 MP4**
-
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-squeezenet_v1.1      58.78 ms            (1.05 ms)
-mobilenet            78.39 ms            (1.33 ms)
-resnet-18            125.77 ms           (3.07 ms)
-vgg-16               676.56 ms           (4.66 ms)
-```
-
 ## AMD GPU
 dtype=float32 and batch_size=1
+
+-  **Vega FE (gfx900)**
 
 ```bash
 --------------------------------------------------

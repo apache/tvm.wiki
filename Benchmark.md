@@ -2,131 +2,75 @@
 
 [ARM CPU](#arm-cpu)
 
+[Mobile GPU](#mobile-gpu)
+
 [NVIDIA GPU](#nvidia-gpu)
 
 [AMD GPU](#amd-gpu)
 
-[Mobile GPU](#mobile-gpu)
-
 
 ## ARM CPU
-Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used. We use dtype=float32 and batch_size=1 for the following benchmark.
+Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used.
 
-- **Firefly-RK3399 : 2 x Cortex A72 1.8Ghz**
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-squeezenet v1.1      48.87 ms            (1.07 ms)
-mobilenet            77.86 ms            (0.09 ms)
-resnet-18            162.55 ms           (0.14 ms)
-vgg-16               912.44 ms           (0.32 ms)
-```
+#### Devices
+  - Firefly-RK3399 : 2 x Cortex A72 1.8Ghz
+  - Raspberry Pi 3B : 4 x Cortex A53 1.2Ghz
+  - Huawei P20 Pro / Mate10 Pro (Soc: HiSilicon Kirin 970) : (4 x Cortex A73 2.36GHz)
+  - Google Pixel 2 (Soc: Qualcomm Snapdragon 835) : (4 × Kyro 2.35 GHz)
+  - PYNQ (2 x Cortex-A9 650MHz)
 
-- **Raspberry Pi 3B : 4 x Cortex A53 1.2Ghz**
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-squeezenet v1.1      92.34 ms            (0.07 ms)
-mobilenet            124.34 ms           (0.11 ms)
-resnet-18            325.06 ms           (0.23 ms)
-vgg-16               crashed due to out of memeory
-```
+#### Results
 
-- **Huawei P20 Pro / Mate10 Pro (Soc: HiSilicon Kirin 970) : (4 x Cortex A73 2.36GHz)**
+* dtype=float32, batch_size = 1
 
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
--------------------------------------------------
-squeezenet v1.1      27.53 ms            (1.14 ms)
-mobilenet            42.53 ms            (0.31 ms)
-resnet-18            76.74 ms            (0.18 ms)
-vgg-16               479.84 ms           (0.92 ms)
-```
-
-- **Google Pixel 2 (Soc: Qualcomm Snapdragon 835) : (4 × Kyro 2.35 GHz)**
-```
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-squeezenet v1.1      23.57 ms            (0.42 ms)
-mobilenet            38.86 ms            (0.11 ms)
-resnet-18            63.95 ms            (0.03 ms)
-vgg-16               407.75 ms           (9.57 ms)
-```
-
--  **PYNQ (2 x Cortex-A9 650MHz)**
-
-```
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-squeezenet v1.1      452.40 ms           (0.09 ms)
-mobilenet            772.16 ms           (0.25 ms)
-resnet-18            1243.49 ms          (0.67 ms)
-vgg-16               crashed due to out of memeory
-```
+| | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | squeezenet-v1.0 | squeezenet-v1.1 | vgg-16 | vgg-19 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Raspberry Pi 3B | 610.2 | 2074.2 | 121.8 | 104.8 | 320.0 | 726.0 | 185.1 | 94.0 | 1772.0 | 2119.8 |
+| Firefly RK3399 | 336.8 | 1304.4 | 77.9 | 64.8 | 158.6 | 403.2 | 94.3 | 48.2 | 903.5 | 1086.0 |
+| Huawei P20 Pro | 179.7 | 444.7 | 51.4 | 33.4 | 77.4 | 232.5 | 51.4 | 26.0 | 486.3 | 729.4 |
+| Google Pixel2 | 161.0 | 434.8 | 39.6 | 29.3 | 66.0 | 181.1 | 47.3 | 23.0 | 397.1 | 485.0 |
+| Xilinx PYNQ | 2887.0 | 9691.7 | 721.4 | 513.3 | 1231.7 | 3585.5 | 913.0 | 478.3 | -1.0 | -1.0 |
 
 ## Mobile GPU
+#### Devices
+* Mali-T860 MP4: On Firefly-RK3399. Its frequency is locked to 800MHz.
 
-dtype=float32 and batch_size=1
+#### Results
+* dtype=**float32** and batch_size=1
 
--  **Mali T860 MP4**
+| | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | squeezenet-v1.0 | squeezenet-v1.1 | vgg-16 | vgg-19 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mali-T860 | 410.6 | 784.7 | 79.5 | 77.7 | 127.3 | 354.7 | 111.0 | 62.5 | 673.2 | 792.1 |
 
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-squeezenet_v1.1      58.78 ms            (1.05 ms)
-mobilenet            78.39 ms            (1.33 ms)
-resnet-18            125.77 ms           (3.07 ms)
-vgg-16               676.56 ms           (4.66 ms)
-```
+* dtype=**float16** and batch_size=1
+
+| | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | squeezenet-v1.0 | squeezenet-v1.1 | vgg-16 | vgg-19 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mali-T860 | 295.4 | 464.9 | 52.9 | 60.7 | 84.3 | 221.0 | 77.3 | 46.7 | 405.6 | 472.8 |
+
 
 ## NVIDIA GPU
+#### Devices
+* Jetson TX2: on Max-N mode 1.3GHz
+* GTX 1080 TI, GTX Titan X
 
-dtype=float32 and batch_size=1
+#### Results
+* dtype=float32 and batch_size=1
 
--  **NVIDIA 1080 Ti**
+| | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | vgg-16 | vgg-19 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GTX 1080 Ti | 3.6 | 5.8 | 0.7 | 1.0 | 1.1 | 2.8 |4.2 | 4.8 |
+| GTX TITAN X | 5.8 | 9.9 | 1.0 | 1.6 | 1.6 | 4.3 |6.3 | 7.4 |
+| Jetson TX2 | 26.8 | 45.7 | 5.2 | 8.8 | 9.6 | 26.2| 58.2 | 68.8 |
 
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-resnet-50            2.69 ms             (0.04 ms)
-mobilenet            0.62 ms             (0.00 ms)
-vgg-19               4.56 ms             (0.01 ms)
-inception_v3         5.75 ms             (0.00 ms)
-```
-
--  **NVIDIA Titan X**
-
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-resnet-50            4.34 ms             (0.03 ms)
-mobilenet            0.98 ms             (0.00 ms)
-vgg-19               7.38 ms             (0.00 ms)
-inception_v3         9.65 ms             (0.04 ms)
-```
 
 ## AMD GPU
-dtype=float32 and batch_size=1
+* dtype=float32 and batch_size=1
 
--  **Vega FE (gfx900)**
+| | densenet-121 | inception-v3 | mobilenet | resnet-18 | resnet-50 | vgg-16 | vgg-19 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Vega FE | 5.8 | 8.9 | 1.0 | 1.6 | 4.5 | 6.3 | 7.2 |
 
-```bash
---------------------------------------------------
-Network Name         Mean Inference Time (std dev)
---------------------------------------------------
-resnet-50            4.44 ms             (0.01 ms)
-mobilenet            1.01 ms             (0.00 ms)
-vgg-19               7.03 ms             (0.00 ms)
-inception_v3         8.80 ms             (0.03 ms)
-```
 
 # Reproduce
 see readme page here https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers

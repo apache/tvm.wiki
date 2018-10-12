@@ -1,3 +1,7 @@
+# About
+This page contains the benchmark results for several popular image classification models.
+We auto-tune all listed models on target platforms and benchmark the inference performance (time cost per image).
+
 # Content
 
 [ARM CPU](#arm-cpu)
@@ -7,7 +11,6 @@
 [NVIDIA GPU](#nvidia-gpu)
 
 [AMD GPU](#amd-gpu)
-
 
 ## ARM CPU
 Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used.
@@ -21,7 +24,7 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 
 #### Results
 
-* dtype=float32, batch_size = 1
+* dtype = float32, batch_size = 1 (unit: ms)
 
 | | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | squeezenet-v1.0 | squeezenet-v1.1 | vgg-16 | vgg-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,13 +39,13 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 * Mali-T860 MP4: On Firefly-RK3399. Its frequency is locked to 800MHz.
 
 #### Results
-* dtype=**float32** and batch_size=1
+* dtype = **float32**, batch_size = 1 (unit: ms)
 
 | | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | squeezenet-v1.0 | squeezenet-v1.1 | vgg-16 | vgg-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mali-T860 | 410.6 | 784.7 | 79.5 | 77.7 | 127.3 | 354.7 | 111.0 | 62.5 | 673.2 | 792.1 |
 
-* dtype=**float16** and batch_size=1
+* dtype = **float16** and batch_size = 1 (unit: ms)
 
 | | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | squeezenet-v1.0 | squeezenet-v1.1 | vgg-16 | vgg-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -55,7 +58,8 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 * GTX 1080 TI, GTX Titan X
 
 #### Results
-* dtype=float32 and batch_size=1
+
+* dtype = float32, batch_size = 1 (unit: ms)
 
 | | densenet-121 | inception-v3 | mobilenet | mobilenet-v2 | resnet-18 | resnet-50 | vgg-16 | vgg-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,7 +69,7 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 
 
 ## AMD GPU
-* dtype=float32 and batch_size=1
+* dtype = float32, batch_size = 1 (unit: ms)
 
 | | densenet-121 | inception-v3 | mobilenet | resnet-18 | resnet-50 | vgg-16 | vgg-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

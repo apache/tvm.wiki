@@ -4,13 +4,13 @@ We auto-tune all listed models on target platforms and benchmark the inference p
 
 # Content
 
-[ARM CPU](#arm-cpu)
-
-[Mobile GPU](#mobile-gpu)
-
-[NVIDIA GPU](#nvidia-gpu)
-
-[AMD GPU](#amd-gpu)
+- Results
+  * [ARM CPU](#arm-cpu) 
+  * [Mobile GPU](#mobile-gpu)
+  * [NVIDIA GPU](#nvidia-gpu)
+  * [AMD GPU](#amd-gpu)
+- Links
+  * [Reproduce](#reproduce)
 
 ## ARM CPU
 Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwise, we will use all cores. In the following device specifications, we only list the cores being used.
@@ -77,4 +77,4 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 
 
 # Reproduce
-see readme page here https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers
+See readme page https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers.

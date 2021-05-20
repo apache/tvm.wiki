@@ -1,5 +1,8 @@
 Welcome to the tvm wiki!
 
-[Benchmark](https://github.com/dmlc/tvm/wiki/Benchmark)
-
 [Docs](https://docs.tvm.ai/)
+
+[New Benchmark (include auto-scheduler but on fewer backends)](https://github.com/tlc-pack/TLCBench)
+
+[Old Benchmark (on more networks and backends)](https://github.com/dmlc/tvm/wiki/Benchmark)
+

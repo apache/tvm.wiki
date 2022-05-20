@@ -24,6 +24,8 @@ These are mostly suggestions and need not be adhered to by the letter. If there 
         git commit --amend  # prepend '[skip ci]' to the commit title before you submit the PR
         ```
     * If the failure is due to a CI problem (e.g. a timeout, network problems, failure outside of a build or test), file an issue with `[ci]` prefixed to the title. This will auto-tag all CI maintainers.
+* **Once you are done triaging a failure, message a short summary in reply to the automated message in `#tvm-ci-failures` on Discord**
+* **It is not your job to fix the failures! You can if you want, but the only expectation is triaging**
 * This is not a real on-call, if you can't check on some day then it's fine to skip it and check both days on the next. If you're going to be out for a week, arrange in `#tvm-ci-failures` to swap rotations with someone. If you find the workload too much, you can resign from the rotation or scale back your participation.
 * Rotations are a week long in order to make it simpler to know if you're on or not and give people time to work out their own flows.
 

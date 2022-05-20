@@ -1,6 +1,6 @@
-Calendar rotation: `<link tbd>`
-
 TVM's CI fails on `main` and PRs with unrelated changes all the time. The purpose of the rotation above is to get these failures triaged and managed quickly improve the developer experience for TVM. This page documents what to do while you are the "on-call".
+
+[**Rotation Schedule Calendar**](https://calendar.google.com/calendar/embed?src=c_e79ouh5v2c6m2804m7hnu2tk1s%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
 ## Monitoring
 

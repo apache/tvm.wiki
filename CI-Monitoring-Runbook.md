@@ -8,7 +8,7 @@ These are mostly suggestions and need not be adhered to by the letter. If there 
 
 * During each week day of your rotation, check the CI status of TVM commits during that day: https://github.com/apache/tvm/commits/main (failures are also messaged to the `#tvm-ci-failures` channel on Discord)
     * If there are failures, investigate each one by clicking through to the logs
-    * If the failure is due to a test, file an issue and look in the git blame history for that test to find people to tag. **All flaky test issues should have at least 1 person tagged**
+    * If the failure is due to a test, file an issue via the link in the failing PR run and look in the git blame history for that test to find people to tag. **All flaky test issues should have at least 1 person tagged**
        * Disable the flaky tests in code and submit a PR. **Make sure to link the issue in the PR message**
 
             ```python

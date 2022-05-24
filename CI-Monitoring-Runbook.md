@@ -2,6 +2,8 @@ TVM's CI fails on `main` and PRs with unrelated changes all the time. The purpos
 
 [**Rotation Schedule Calendar**](https://calendar.google.com/calendar/embed?src=c_e79ouh5v2c6m2804m7hnu2tk1s%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
+[**#tvm-ci-failures Discord**](https://discord.com/channels/842881557190541343/935667146816626758)
+
 ## Monitoring
 
 These are mostly suggestions and need not be adhered to by the letter. If there are adjustments or useful information you discover during your rotation, please add them to this page.
@@ -31,4 +33,4 @@ These are mostly suggestions and need not be adhered to by the letter. If there 
 
 ## Joining
 
-Interested in helping out? Join the Discord and announce your interest to the team in the `#tvm-ci-failures` channel.
+Interested in helping out? Join [the Discord](https://discord.com/channels/842881557190541343/935667146816626758) and announce your interest to the team in the `#tvm-ci-failures` channel.

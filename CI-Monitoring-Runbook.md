@@ -1,6 +1,6 @@
 TVM's CI fails on `main` and PRs with unrelated changes all the time. The purpose of the rotation above is to get these failures triaged and managed quickly improve the developer experience for TVM. This page documents what to do while you are the "on-call".
 
-[**Rotation Schedule**](https://github.com/apache/tvm/issues/11462)
+[**Rotation Schedule (issue #11462)**](https://github.com/apache/tvm/issues/11462)
 
 [**#tvm-ci-failures Discord**](https://discord.com/channels/842881557190541343/935667146816626758)
 

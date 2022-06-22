@@ -10,7 +10,10 @@ These are mostly suggestions and need not be adhered to by the letter. If there 
 
 * During each week day of your rotation, check the CI status of TVM commits during that day: https://github.com/apache/tvm/commits/main (failures are also messaged to the [`#tvm-ci-failures` channel on Discord](https://discord.com/channels/842881557190541343/935667146816626758))
     * If there are failures, investigate each one by clicking through to the logs
-    * If the failure is due to a test, file an issue via the link in the failing PR run and look in the git blame history for that test to find people to tag. **All flaky test issues should have at least 1 person tagged**
+    * If the failure is due to a test, file an issue via the link in the failing PR run and look in the git blame history for that test to find people to tag. **All flaky test issues should have at least 1 person tagged**. 
+       * The "Report flaky test shortcut" link shows up at the end of unit test steps, e.g. 
+![image](https://user-images.githubusercontent.com/9407960/175079155-7831f532-c52e-4088-a9a9-dcb13a72470c.png)
+
        * Disable the flaky tests in code and submit a PR. **Make sure to link the issue in the PR message**
 
             ```python

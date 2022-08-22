@@ -23,7 +23,7 @@ These are mostly suggestions and need not be adhered to by the letter. If there 
       * TVM CI issues are reported and tracked in Github ([link](https://github.com/apache/tvm/issues))
       * TVM CI _flaky-test_ issues should use the [flaky-test issue template](https://github.com/apache/tvm/issues/new?assignees=&labels=test%3A+flaky&template=flaky-test.md&title=%5BFlaky+Test%5D+).
     * **Every CI issue should have some kind of mitigation or mitigation plan**
-        * As the CI oncall it is your responsibility to triage CI issues to the oss-team or test authors to address issues (in addition to reporting)
+        * As the CI oncall it is your responsibility to triage CI issues to the oss-team or test authors to address issues (in addition to reporting). Triaging means tagging relevant people on the associated issues. Test authors should be tagged individually. To tag the oss-team, add `[ci]` to the issue title.
 * **It is not your job to fix the failures! You can if you want, but the only expectation is triaging**
 * This is not a real on-call, if you can't check on some day then it's fine to skip it and check both days on the next. If you're going to be out for a week, arrange in `#tvm-ci-failures` to swap rotations with someone. If you find the workload too much, you can resign from the rotation or scale back your participation.
 * Rotations are a week long in order to make it simpler to know if you're on or not and give people time to work out their own flows.

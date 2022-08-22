@@ -20,6 +20,8 @@ These are mostly suggestions and need not be adhered to by the letter. If there 
 * During each week day of your rotation, check the CI status of TVM commits during that day: https://github.com/apache/tvm/commits/main (failures are also messaged to the [`#tvm-ci-failures` channel on Discord](https://discord.com/channels/842881557190541343/935667146816626758)). An exploded view of each CI job crossed with commits is available [here](https://driazati.github.io/tvm-hud/ci/apache/tvm/main).
     * If there are failures, investigate each one by clicking through to the logs
     * **Every failure on `main` should get an issue filed or be linked to an existing issue**
+      * TVM CI issues are reported and tracked in Github ([link](https://github.com/apache/tvm/issues))
+      * TVM CI _flaky-test_ issues should use the [flaky-test issue template](https://github.com/apache/tvm/issues/new?assignees=&labels=test%3A+flaky&template=flaky-test.md&title=%5BFlaky+Test%5D+).
     * **Every CI issue should have some kind of mitigation or mitigation plan**
         * As the CI oncall it is your responsibility to triage CI issues to the oss-team or test authors to address issues (in addition to reporting)
 * **It is not your job to fix the failures! You can if you want, but the only expectation is triaging**

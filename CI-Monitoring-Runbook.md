@@ -15,7 +15,7 @@ TVM's CI fails on `main` and PRs with unrelated changes all the time. The purpos
 
 ## Monitoring
 
-These are mostly suggestions and need not be adhered to by the letter. If there are adjustments or useful information you discover during your rotation, please add them to this page. Rotations last one work week, starting Monday (and extending retroactively from the end of the last rotation) and ending on Friday at 5 PM local time.
+These are mostly suggestions and need not be adhered to by the letter. If there are adjustments or useful information you discover during your rotation, please add them to this page. Rotations last one work week, starting Monday (and extending retroactively from the end of the last rotation, so on Monday you would triage failures from the previous Saturday and Sunday) and ending on Friday at 5 PM local time.
 
 * During each week day of your rotation, check the CI status of TVM commits during that day: https://github.com/apache/tvm/commits/main (failures are also messaged to the [`#tvm-ci-failures` channel on Discord](https://discord.com/channels/842881557190541343/935667146816626758)). An exploded view of each CI job crossed with commits is available [here](https://driazati.github.io/tvm-hud/ci/apache/tvm/main).
     * If there are failures, investigate each one by clicking through to the logs

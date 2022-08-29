@@ -2,7 +2,30 @@ TVM's CI fails on `main` and PRs with unrelated changes all the time. The purpos
 
 [**Rotation Schedule (issue #11462)**](https://github.com/apache/tvm/issues/11462)
 
-[**#tvm-ci-failures Discord**](https://discord.com/channels/842881557190541343/935667146816626758)
+## Monitoring
+
+These are mostly suggestions and need not be adhered to by the letter. If there are adjustments or useful information you discover during your rotation, please add them to this page. 
+
+* When is a rotation?
+    * Rotations last one work week, starting Monday (and extending retroactively from the end of the last rotation, so on Monday you would triage failures from the previous Saturday and Sunday) and ending on Friday at 5 PM local time.
+* How to I find CI failures?
+    * See the CI status of TVM commits during that day: https://github.com/apache/tvm/commits/main. Failures are also messaged to the [`#tvm-ci-failures` channel on Discord](https://discord.com/channels/842881557190541343/935667146816626758). An exploded view of each CI job crossed with commits is available [here](https://driazati.github.io/tvm-hud/ci/apache/tvm/main).
+* What do I do if there is a CI failure on `main`?
+    1. Search for [existing issues that match that error](https://github.com/apache/tvm/issues?q=is%3Aissue+is%3Aopen+ci)
+    2. If an issue does exist, edit it or leave a comment with the new failure
+    2. If an issue does not exist, open a new one and triage the failure.
+        * **Every failure on `main` should get an issue filed or be linked to an existing issue**
+            * TVM CI issues are reported and tracked in Github ([link](https://github.com/apache/tvm/issues))
+            * Flaky tests should use the [flaky-test issue template](https://github.com/apache/tvm/issues/new?assignees=&labels=test%3A+flaky&template=flaky-test.md&title=%5BFlaky+Test%5D+). As the oncall you should also follow up with a [PR to mark the flaky test](https://github.com/apache/tvm/wiki/CI-Monitoring-Runbook#flaky-test-failures) with `@pytest.mark.xfail`.
+        * **Every CI issue should have**:
+            * A short snippet from the relevant logs (if possible), this makes later searching for the same issue much easier
+            * Someone tagged to investigate or address the issue. For test failures tag the test author. For CI infra failures, add `[ci]` to the title to tag the TVM OSS team.
+            * Some kind of mitigation or mitigation plan. Coming up with this is usually up to the triagee, though the oncall should follow up with them until a plan is in place.
+
+### Other Notes on Monitoring
+* **It is not your job to fix the failures! You can if you want, but the only expectation is triaging**
+* This is not a real on-call, if you can't check on some day then it's fine to skip it and check both days on the next. If you're going to be out for a week, arrange in `#tvm-ci-failures` to swap rotations with someone. If you find the workload too much, you can resign from the rotation or scale back your participation.
+* Rotations are a week long in order to make it simpler to know if you're on or not and give people time to work out their own flows.
 
 ## Background
 
@@ -12,24 +35,6 @@ TVM's CI fails on `main` and PRs with unrelated changes all the time. The purpos
     * A flaky test is a specific test case that failed for reasons not related to the pull request (PR) that is being tested
 * What is an CI infrastructure failure?
     * An infra failure is any failure that happens outside of a test case (e.g. network errors, errors in CI job definitions)
-
-## Monitoring
-
-These are mostly suggestions and need not be adhered to by the letter. If there are adjustments or useful information you discover during your rotation, please add them to this page. Rotations last one work week, starting Monday (and extending retroactively from the end of the last rotation, so on Monday you would triage failures from the previous Saturday and Sunday) and ending on Friday at 5 PM local time.
-
-* During each week day of your rotation, check the CI status of TVM commits during that day: https://github.com/apache/tvm/commits/main (failures are also messaged to the [`#tvm-ci-failures` channel on Discord](https://discord.com/channels/842881557190541343/935667146816626758)). An exploded view of each CI job crossed with commits is available [here](https://driazati.github.io/tvm-hud/ci/apache/tvm/main).
-    * If there are failures, investigate each one by clicking through to the logs
-    * **Every failure on `main` should get an issue filed or be linked to an existing issue**
-      * TVM CI issues are reported and tracked in Github ([link](https://github.com/apache/tvm/issues))
-      * TVM CI _flaky-test_ issues should use the [flaky-test issue template](https://github.com/apache/tvm/issues/new?assignees=&labels=test%3A+flaky&template=flaky-test.md&title=%5BFlaky+Test%5D+).
-    * **Every CI issue should have a short snippet from the relevant logs** (if possible)
-        * This makes later searching for the same issue much easier
-    * **Every CI issue should have some kind of mitigation or mitigation plan**
-        * As the CI oncall it is your responsibility to triage CI issues to the oss-team or test authors to address issues (in addition to reporting). Triaging means tagging relevant people on the associated issues. Test authors should be tagged individually. To tag the oss-team, add `[ci]` to the issue title.
-* **It is not your job to fix the failures! You can if you want, but the only expectation is triaging**
-* This is not a real on-call, if you can't check on some day then it's fine to skip it and check both days on the next. If you're going to be out for a week, arrange in `#tvm-ci-failures` to swap rotations with someone. If you find the workload too much, you can resign from the rotation or scale back your participation.
-* Rotations are a week long in order to make it simpler to know if you're on or not and give people time to work out their own flows.
-
 
 ## Frequently Used Mitigations
 

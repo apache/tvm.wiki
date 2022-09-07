@@ -66,6 +66,10 @@ Please edit this section as needed to add common failure modes
 ### CI infra failures
 * If a failure happens in any part of Jenkins outside of a test case, it is an infrastructure failure. File an issue with `[ci]` prefixed to the title. This will auto-tag all CI maintainers.
 
+### Test sharding
+
+* TVM tests are split among many nodes to enable horizontal scaling in CI. These splits are fixed in [`Test.groovy.j2`](https://github.com/apache/tvm/blob/main/ci/jenkins/Test.groovy.j2) and occasionally need to be readjusted. See https://github.com/apache/tvm/pull/12473 for an example.
+
 ## Joining
 
 Interested in helping out? Comment on https://github.com/apache/tvm/issues/11462.

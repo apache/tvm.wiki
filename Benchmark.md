@@ -9,6 +9,7 @@ We auto-tune all listed models on target platforms and benchmark the inference p
   * [Mobile GPU](#mobile-gpu)
   * [NVIDIA GPU](#nvidia-gpu)
   * [AMD GPU](#amd-gpu)
+  * [Adreno GPU](#adreno-gpu)
 - Links
   * [Reproduce](#reproduce)
 
@@ -75,6 +76,19 @@ Note: If a board has big.LITTLE architecture, we will use all big cores. Otherwi
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vega FE | 5.8 | 8.9 | 1.0 | 1.6 | 4.5 | 6.3 | 7.2 |
 
+## Adreno GPU
+
+#### Devices
+  - Snapdragon Gen 1 : Adreno 730
+
+#### Results
+
+* batch_size = 1 (unit: ms)
+
+| | Resnet 18 | Resnet 34 | Resnet 50 | VGG-16 | VGG-19 | Densenet-121 | Inception V3 | MobilenetV1 | Squeezenet-v1.0 | Squeezenet-v1.1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FP32 | 9.56 | 15.37 | 18.25 | 54.20 | 108.71 | 27.33 | 39.54 | 3.82 | 6.89 | 3.24 |
+| FP16 | 6.94 | 11.94 | 13.77 | 34.58 | 41.23  | 11.93 | 30.13 | 2.72 | 4.75 | 2.52 |
 
 # Reproduce
 See readme page https://github.com/dmlc/tvm/tree/master/apps/benchmark on how to get these numbers.
